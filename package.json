@@ -1,0 +1,12 @@
+{
+  "name": "elderly-care-website",
+  "version": "1.0.0",
+  "description": "Professional bilingual elderly healthcare website",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["healthcare", "elderly", "bilingual"],
+  "author": "",
+  "license": "ISC"
+}
